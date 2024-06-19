@@ -8,3 +8,5 @@
 
 ## 🔗[API Docs](https://github.com/SamWachira1/EquiFlow-/wiki/API-Docs)
 
+## 🖼️ WireFrames 
+
