@@ -4,7 +4,7 @@
 
 ## 💡[Database Schema ](https://github.com/SamWachira1/EquiFlow-/wiki/Database-Schema)
 
-## 📚User Stories
+## 📚[User Stories ](https://github.com/SamWachira1/EquiFlow-/wiki/User-Stories)
 
 ## 🔗 API Docs
 
