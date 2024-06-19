@@ -1,6 +1,6 @@
 # Welcome to the EquiFlow! 
 
-## Feature List 
+## 🚀Feature List 
 
 ## 💡Database Schema
 
