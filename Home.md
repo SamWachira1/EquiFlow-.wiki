@@ -1,6 +1,6 @@
 # Welcome to the EquiFlow! 
 
-## 🚀Feature List 
+## 🚀[Feature List ](https://github.com/DevStudenko/HyperComm/wiki/Features-List)
 
 ## 💡Database Schema
 
