@@ -2,8 +2,8 @@
   Logged-in users can:
 * View their holdings.
 * Create a new holdings.
-* Update their purchasing power(add fake money).
-* Delete their holdings (selling stocks).
+* Update their purchasing power(add 'money').
+* Delete their holdings (selling securities).
 
 ## 📊 Securities Details
    Logged-in users can:
