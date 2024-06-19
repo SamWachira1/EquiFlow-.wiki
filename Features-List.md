@@ -7,20 +7,20 @@
 
 ## 📊 Securities Details
    Logged-in users can:
-* View details of selected stocks.
-* Purchase stocks and add them to their holdings.
-* Update the amount of stocks they want to purchase.
+* View details of selected securities.
+* Purchase securities and add them to their holdings.
+* Update the amount of securities they want to purchase.
 * Delete securities from their order.
 
 ## 📋 Watchlist
    Logged-in users can:
-* View all of their watched stocks.
-* Add a stock to their watchlist.
-* Remove a stock from their watchlist.
+* View all of their watched securities.
+* Add securities to their watchlist.
+* Remove securities from their watchlist.
 
 ## 🔍 Search
    Logged-in users can:
-* Search for a stock by name.
+* Search for securities by name.
 * View the results of their search.
 
 ## 🧾 Transactions (Bonus)
