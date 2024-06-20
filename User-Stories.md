@@ -40,29 +40,6 @@
 * Users can see the number of shares they own.
 * Buttons are available for purchasing and selling the stock.
 
-## Home Page Detailed Features
-
-### 🔍 Search Bar
-* A search bar is available at the top of the page for users to search for stock tickers.
-
-### 📈 Portfolio Value Graph
-* Users see their current portfolio value displayed at the top of a chart.
-* The chart can be filtered by days, weeks, months, and years.
-
-### 💵 Buying Power Display
-* Users see their current buying power displayed underneath their portfolio value graph.
-
-### 📋 Watchlist Box
-* Users see a box on the right side of the page containing their watchlists.
-* These watchlists can contain various stocks.
-
-### 📰 News Stories
-* Users see a list of current news stories underneath the currently shown stock on the stock detail page.
-
-### ➕ Watchlist Management
-* Logged-in users can click a button to add any stock to any of their watchlists.
-* Clicking the button opens a modal showing all watchlists created by the user.
-
 ## 🎁 Bonus: Transactions
 * Users should be able to view their transaction history.
 * Users should be able to "order" stocks at a certain time/frequency.
